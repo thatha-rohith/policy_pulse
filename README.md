@@ -1,4 +1,4 @@
-# PolicyPulse AI v4.0 — Enterprise Payment Integrity Control Tower
+# PolicyPulse AI  — Enterprise Payment Integrity Control Tower
 
 **Problem Statement 1: Policy Benchmarking Pipeline Across Top Payers**
 
