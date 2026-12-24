@@ -1,0 +1,18 @@
+{
+  "payer": "medicare",
+  "policy_id": "LCD-L39036",
+  "topic_id": "spinal_procedures",
+  "procedure_codes": [
+    "64483",
+    "62323"
+  ],
+  "diagnosis_codes": [
+    "M54.16",
+    "M51.16"
+  ],
+  "coverage_decision": "conditional",
+  "prior_authorization": "required",
+  "modifier_rules": "modifier_59_or_x_required_for_distinct_service",
+  "frequency_limits": "4 epidural injection sessions per region per 12 months",
+  "effective_date": "2025-04-01"
+}

@@ -1,0 +1,20 @@
+{
+  "payer": "medicare",
+  "policy_id": "NCD-90.2",
+  "topic_id": "genetic_testing",
+  "procedure_codes": [
+    "81162",
+    "81329",
+    "81479"
+  ],
+  "diagnosis_codes": [
+    "C50.919",
+    "G12.0",
+    "Z80.3"
+  ],
+  "coverage_decision": "conditional",
+  "prior_authorization": "not_required",
+  "modifier_rules": "standard_ncci_edits_only",
+  "frequency_limits": "Limited to one test per primary cancer diagnosis unless clinical progression requires re-testing.",
+  "effective_date": "2025-01-01"
+}

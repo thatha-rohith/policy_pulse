@@ -1,0 +1,112 @@
+# Verified publicly accessible US payer policy portals & datasets.
+# Strictly public-only: robots.txt and rate limits are enforced on every live request.
+rate_limit_seconds: 1.5
+user_agent: "PolicyPulseEnterpriseBot/3.0 (+public-payment-integrity-research)"
+
+payers:
+  medicare:
+    display_name: "CMS Medicare (Baseline)"
+    role: "baseline"
+    portal_url: "https://www.cms.gov/medicare-coverage-database/downloads/downloads.aspx"
+    ncci_url: "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-procedure-procedure-ptp-edits"
+    policies:
+      - policy_id: "NCD-100.1"
+        policy_title: "CMS NCD 100.1 - Bariatric Surgery for Treatment of Co-Morbid Conditions"
+        topic_id: "bariatric_surgery"
+        effective_date: "2025-01-01"
+        url: "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?NCDId=57"
+      - policy_id: "NCD-240.4.1"
+        policy_title: "CMS NCD 240.4.1 - Sleep Testing for Obstructive Sleep Apnea (OSA)"
+        topic_id: "sleep_studies"
+        effective_date: "2025-01-01"
+        url: "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?NCDId=330&NCDver=1"
+
+  uhc:
+    display_name: "UnitedHealthcare"
+    role: "commercial"
+    portal_url: "https://www.uhcprovider.com/en/policies-protocols/commercial-policies.html"
+    policies:
+      - policy_id: "UHC-BAR-COMM"
+        policy_title: "UnitedHealthcare Commercial Medical Policy: Bariatric Surgery"
+        topic_id: "bariatric_surgery"
+        effective_date: "2026-01-01"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf"
+      - policy_id: "UHC-OSA-COMM"
+        policy_title: "UnitedHealthcare Commercial Medical Policy: Obstructive & Central Sleep Apnea Treatment"
+        topic_id: "sleep_studies"
+        effective_date: "2026-11-01"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/obstructive-sleep-apnea-treatment.pdf"
+      - policy_id: "UHC-GEN-NEURO"
+        policy_title: "UnitedHealthcare Commercial Medical Policy: Genetic Testing for Neurological Disorders"
+        topic_id: "genetic_testing"
+        effective_date: "2026-09-01"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/genetic-testing-neuromuscular-disorders.pdf"
+      - policy_id: "UHC-MOD-REF"
+        policy_title: "UnitedHealthcare Reimbursement Policy: Modifier Reference Policy (Modifier 25)"
+        topic_id: "modifier_25"
+        effective_date: "2026-01-01"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Modifier-Reference-Policy.pdf"
+      - policy_id: "UHC-GLOBAL-DAYS"
+        policy_title: "UnitedHealthcare Reimbursement Policy: Global Days Policy (Modifiers 24/25/57)"
+        topic_id: "modifier_25"
+        effective_date: "2026-01-01"
+        url: "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-reimbursement/COMM-Global-Days-Policy.pdf"
+
+  aetna:
+    display_name: "Aetna"
+    role: "commercial"
+    portal_url: "https://www.aetna.com/health-care-professionals/clinical-policy-bulletins.html"
+    policies:
+      - policy_id: "CPB-0157"
+        policy_title: "Aetna Clinical Policy Bulletin 0157: Obesity Surgery"
+        topic_id: "bariatric_surgery"
+        effective_date: "2026-01-01"
+        url: "https://www.aetna.com/cpb/medical/data/100_199/0157.html"
+      - policy_id: "CPB-0016"
+        policy_title: "Aetna Clinical Policy Bulletin 0016: Back Pain - Invasive Procedures"
+        topic_id: "spinal_procedures"
+        effective_date: "2025-11-29"
+        url: "https://www.aetna.com/cpb/medical/data/1_99/0016.html"
+      - policy_id: "CPB-0743"
+        policy_title: "Aetna Clinical Policy Bulletin 0743: Spinal Surgery - Laminectomy and Fusion"
+        topic_id: "spinal_procedures"
+        effective_date: "2024-10-05"
+        url: "https://www.aetna.com/cpb/medical/data/700_799/0743.html"
+      - policy_id: "CPB-0070"
+        policy_title: "Aetna Clinical Policy Bulletin 0070: Diabetes Tests, Programs and Supplies (CGM)"
+        topic_id: "diabetes_cgm"
+        effective_date: "2026-01-01"
+        url: "https://www.aetna.com/cpb/medical/data/1_99/0070.html"
+
+  cigna:
+    display_name: "Cigna"
+    role: "commercial"
+    portal_url: "https://static.cigna.com/assets/chcp/resourceLibrary/coveragePolicies/index.html"
+    policies:
+      - policy_id: "IP-0063"
+        policy_title: "Cigna Coverage Policy IP0063: Spinal Muscular Atrophy (Genetic Testing & Therapy)"
+        topic_id: "genetic_testing"
+        effective_date: "2026-01-01"
+        url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/pharmacy/ip_0063_coveragepositioncriteria_risdiplam.pdf"
+      - policy_id: "IP-0790"
+        policy_title: "Cigna Coverage Policy IP0790: Spinal Muscular Atrophy Gene Therapy"
+        topic_id: "genetic_testing"
+        effective_date: "2026-02-12"
+        url: "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/pharmacy/ip_0790_coveragepositioncriteria_spinal_muscular_atrophy_gene_therapy_itvisma.pdf"
+
+  anthem:
+    display_name: "Elevance / Anthem"
+    role: "commercial"
+    portal_url: "https://www.anthem.com/provider/policies/clinical-guidelines/"
+    policies:
+      - policy_id: "ANT-MOD-LIST"
+        policy_title: "Anthem Reimbursement Policy: Modifier Usage Code List (Modifiers 25 & 57)"
+        topic_id: "modifier_25"
+        effective_date: "2026-01-01"
+        url: "https://providers.anthem.com/docs/gpp/ALL_GBD_RP_ModifierUsageCodelist.pdf"
+
+  humana:
+    display_name: "Humana"
+    role: "commercial"
+    portal_url: "https://mcp.humana.com/tad/tad_new/Home.aspx"
+    policies: []

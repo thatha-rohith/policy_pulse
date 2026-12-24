@@ -1,0 +1,19 @@
+{
+  "payer": "medicare",
+  "policy_id": "NCD-240.4.1",
+  "topic_id": "sleep_studies",
+  "procedure_codes": [
+    "95810",
+    "95811",
+    "95806",
+    "G0399"
+  ],
+  "diagnosis_codes": [
+    "G47.33"
+  ],
+  "coverage_decision": "conditional",
+  "prior_authorization": "not_required",
+  "modifier_rules": "standard_ncci_edits_only",
+  "frequency_limits": "up to 2 diagnostic sleep studies per 12 months when medically necessary",
+  "effective_date": "2025-01-01"
+}

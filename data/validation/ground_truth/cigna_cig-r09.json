@@ -1,0 +1,18 @@
+{
+  "payer": "cigna",
+  "policy_id": "CIG-R09",
+  "topic_id": "modifier_25",
+  "procedure_codes": [
+    "99213",
+    "99214",
+    "99215"
+  ],
+  "diagnosis_codes": [
+    "Z00.00"
+  ],
+  "coverage_decision": "covered",
+  "prior_authorization": "not_required",
+  "modifier_rules": "modifier_25_requires_separate_documentation",
+  "frequency_limits": "once per day per rendering provider",
+  "effective_date": "2026-03-01"
+}

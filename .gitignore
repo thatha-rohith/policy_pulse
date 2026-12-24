@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+data/db/*.sqlite
+data/raw/live/
+reports/*.json
+reports/*.html
+.env

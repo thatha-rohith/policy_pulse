@@ -1,0 +1,19 @@
+{
+  "payer": "aetna",
+  "policy_id": "CPB-0722",
+  "topic_id": "spinal_procedures",
+  "procedure_codes": [
+    "64483",
+    "62323",
+    "22612"
+  ],
+  "diagnosis_codes": [
+    "M54.16",
+    "M51.16"
+  ],
+  "coverage_decision": "conditional",
+  "prior_authorization": "required",
+  "modifier_rules": "modifier_59_or_x_required_for_distinct_service",
+  "frequency_limits": "up to 3 injection sessions per 12 months per spinal region",
+  "effective_date": "2026-01-01"
+}

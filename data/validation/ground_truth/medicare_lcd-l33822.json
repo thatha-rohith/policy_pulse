@@ -1,0 +1,21 @@
+{
+  "payer": "medicare",
+  "policy_id": "LCD-L33822",
+  "topic_id": "diabetes_cgm",
+  "procedure_codes": [
+    "95249",
+    "A9276",
+    "A9277",
+    "A9278"
+  ],
+  "diagnosis_codes": [
+    "E10.9",
+    "E11.65",
+    "E11.9"
+  ],
+  "coverage_decision": "covered",
+  "prior_authorization": "not_required",
+  "modifier_rules": "standard_ncci_edits_only",
+  "frequency_limits": "1 receiver per 3 years and 3 sensors per 30 days under DMEPOS supply caps",
+  "effective_date": "2025-04-01"
+}

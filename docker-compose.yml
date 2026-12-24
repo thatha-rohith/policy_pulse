@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+  policypulse-ai:
+    build: .
+    container_name: policypulse-ai-enterprise
+    ports:
+      - "8080:8080"
+    environment:
+      - GEMINI_API_KEY=${GEMINI_API_KEY:-}
+      - OLLAMA_BASE_URL=${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+    volumes:
+      - ./data/db:/app/data/db
+      - ./data/raw:/app/data/raw
+      - ./reports:/app/reports
+    restart: unless-stopped

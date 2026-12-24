@@ -1,0 +1,20 @@
+{
+  "payer": "humana",
+  "policy_id": "HUM-CGM-041",
+  "topic_id": "diabetes_cgm",
+  "procedure_codes": [
+    "95249",
+    "A9276",
+    "A9277",
+    "A9278"
+  ],
+  "diagnosis_codes": [
+    "E10.9",
+    "E11.65"
+  ],
+  "coverage_decision": "conditional",
+  "prior_authorization": "required",
+  "modifier_rules": "modifier_25_requires_separate_documentation",
+  "frequency_limits": "No stated limit on sensor replacements when documented device malfunction occurs.",
+  "effective_date": "2026-01-01"
+}

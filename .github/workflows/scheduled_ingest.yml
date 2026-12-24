@@ -1,0 +1,19 @@
+name: Scheduled Payer Policy Download
+
+on:
+  schedule:
+    # Runs every Monday at 02:00 UTC
+    - cron: "0 2 * * 1"
+  workflow_dispatch:
+
+jobs:
+  download-and-benchmark:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -e .
+      - name: Run scheduled official policy download & refresh
+        run: python scripts/schedule_downloads.py --once --run-pipeline

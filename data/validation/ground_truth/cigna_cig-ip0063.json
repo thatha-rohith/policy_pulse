@@ -1,0 +1,19 @@
+{
+  "payer": "cigna",
+  "policy_id": "CIG-IP0063",
+  "topic_id": "genetic_testing",
+  "procedure_codes": [
+    "81162",
+    "81329",
+    "81479"
+  ],
+  "diagnosis_codes": [
+    "C50.919",
+    "G12.0"
+  ],
+  "coverage_decision": "conditional",
+  "prior_authorization": "required",
+  "modifier_rules": "modifier_59_or_x_required_for_distinct_service",
+  "frequency_limits": "one germline genetic panel test per lifetime per gene family",
+  "effective_date": "2026-02-01"
+}

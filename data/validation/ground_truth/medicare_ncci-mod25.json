@@ -1,0 +1,18 @@
+{
+  "payer": "medicare",
+  "policy_id": "NCCI-MOD25",
+  "topic_id": "modifier_25",
+  "procedure_codes": [
+    "99213",
+    "99214",
+    "99215"
+  ],
+  "diagnosis_codes": [
+    "Z00.00"
+  ],
+  "coverage_decision": "covered",
+  "prior_authorization": "not_required",
+  "modifier_rules": "modifier_25_requires_separate_documentation",
+  "frequency_limits": "Limited to once per date of service per provider specialty for the same patient.",
+  "effective_date": "2025-01-01"
+}

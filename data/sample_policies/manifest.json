@@ -1,0 +1,184 @@
+{
+  "policies": [
+    {
+      "payer": "medicare",
+      "policy_id": "NCD-100.1",
+      "policy_title": "Medicare NCD 100.1 Bariatric Surgery for Treatment of Co-Morbid Conditions",
+      "topic_id": "bariatric_surgery",
+      "version_label": "v1",
+      "effective_date": "2025-01-01",
+      "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?NCDId=57",
+      "file": "files/medicare_ncd-100_1_v1.html"
+    },
+    {
+      "payer": "uhc",
+      "policy_id": "UHC-BAR-001",
+      "policy_title": "UnitedHealthcare Commercial Medical Policy: Bariatric Surgery",
+      "topic_id": "bariatric_surgery",
+      "version_label": "v1",
+      "effective_date": "2025-01-01",
+      "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+      "file": "files/uhc_uhc-bar-001_v1.html"
+    },
+    {
+      "payer": "uhc",
+      "policy_id": "UHC-BAR-001",
+      "policy_title": "UnitedHealthcare Commercial Medical Policy: Bariatric Surgery",
+      "topic_id": "bariatric_surgery",
+      "version_label": "v2",
+      "effective_date": "2026-01-01",
+      "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/bariatric-surgery.pdf",
+      "file": "files/uhc_uhc-bar-001_v2.pdf"
+    },
+    {
+      "payer": "aetna",
+      "policy_id": "CPB-0157",
+      "policy_title": "Aetna Clinical Policy Bulletin 0157: Obesity Surgery",
+      "topic_id": "bariatric_surgery",
+      "version_label": "v1",
+      "effective_date": "2026-02-01",
+      "source_url": "https://www.aetna.com/cpb/medical/data/100_199/0157.html",
+      "file": "files/aetna_cpb-0157_v1.html"
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "NCD-240.4.1",
+      "policy_title": "Medicare NCD 240.4.1 Sleep Testing for Obstructive Sleep Apnea",
+      "topic_id": "sleep_studies",
+      "version_label": "v1",
+      "effective_date": "2025-01-01",
+      "source_url": "https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?NCDId=330&NCDver=1",
+      "file": "files/medicare_ncd-240_4_1_v1.html"
+    },
+    {
+      "payer": "uhc",
+      "policy_id": "UHC-SLP-014",
+      "policy_title": "UnitedHealthcare Commercial Policy: Attended Polysomnography and HSAT",
+      "topic_id": "sleep_studies",
+      "version_label": "v1",
+      "effective_date": "2026-01-15",
+      "source_url": "https://www.uhcprovider.com/content/dam/provider/docs/public/policies/comm-medical-drug/obstructive-sleep-apnea-treatment.pdf",
+      "file": "files/uhc_uhc-slp-014_v1.html"
+    },
+    {
+      "payer": "cigna",
+      "policy_id": "CIG-0158",
+      "policy_title": "Cigna Coverage Policy 0158: Obstructive Sleep Apnea Diagnosis",
+      "topic_id": "sleep_studies",
+      "version_label": "v1",
+      "effective_date": "2026-01-01",
+      "source_url": "https://static.cigna.com/assets/chcp/resourceLibrary/coveragePolicies/index.html",
+      "file": "files/cigna_cig-0158_v1.html"
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "LCD-L39036",
+      "policy_title": "Medicare LCD L39036 Epidural Steroid Injections for Pain Management",
+      "topic_id": "spinal_procedures",
+      "version_label": "v1",
+      "effective_date": "2025-04-01",
+      "source_url": "https://www.cms.gov/medicare-coverage-database/view/lcd.aspx?lcdid=39036",
+      "file": "files/medicare_lcd-l39036_v1.html"
+    },
+    {
+      "payer": "aetna",
+      "policy_id": "CPB-0722",
+      "policy_title": "Aetna Clinical Policy Bulletin 0722: Transforaminal Epidural Injections",
+      "topic_id": "spinal_procedures",
+      "version_label": "v1",
+      "effective_date": "2026-01-01",
+      "source_url": "https://www.aetna.com/cpb/medical/data/1_99/0016.html",
+      "file": "files/aetna_cpb-0722_v1.html"
+    },
+    {
+      "payer": "anthem",
+      "policy_id": "ANT-SPN-009",
+      "policy_title": "Anthem Clinical Guideline: Lumbar Epidural Steroid Injections",
+      "topic_id": "spinal_procedures",
+      "version_label": "v1",
+      "effective_date": "2026-02-15",
+      "source_url": "https://providers.anthem.com/docs/gpp/ALL_GBD_RP_ModifierUsageCodelist.pdf",
+      "file": "files/anthem_ant-spn-009_v1.html"
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "NCCI-MOD25",
+      "policy_title": "CMS NCCI Payment Policy: Modifier 25 Same-Day E&M Service",
+      "topic_id": "modifier_25",
+      "version_label": "v1",
+      "effective_date": "2025-01-01",
+      "source_url": "https://www.cms.gov/medicare/coding-billing/national-correct-coding-initiative-ncci-edits/medicare-ncci-policy-manual",
+      "file": "files/medicare_ncci-mod25_v1.html"
+    },
+    {
+      "payer": "cigna",
+      "policy_id": "CIG-R09",
+      "policy_title": "Cigna Reimbursement Policy R09: Modifier 25 E&M with Minor Procedures",
+      "topic_id": "modifier_25",
+      "version_label": "v1",
+      "effective_date": "2025-01-01",
+      "source_url": "https://static.cigna.com/assets/chcp/resourceLibrary/coveragePolicies/index.html",
+      "file": "files/cigna_cig-r09_v1.html"
+    },
+    {
+      "payer": "cigna",
+      "policy_id": "CIG-R09",
+      "policy_title": "Cigna Reimbursement Policy R09: Modifier 25 E&M with Minor Procedures",
+      "topic_id": "modifier_25",
+      "version_label": "v2",
+      "effective_date": "2026-03-01",
+      "source_url": "https://static.cigna.com/assets/chcp/resourceLibrary/coveragePolicies/index.html",
+      "file": "files/cigna_cig-r09_v2.html"
+    },
+    {
+      "payer": "anthem",
+      "policy_id": "ANT-PAY-25",
+      "policy_title": "Anthem Reimbursement Policy: Modifier 25 Same-Day Significant E&M",
+      "topic_id": "modifier_25",
+      "version_label": "v1",
+      "effective_date": "2026-01-01",
+      "source_url": "https://providers.anthem.com/docs/gpp/ALL_GBD_RP_ModifierUsageCodelist.pdf",
+      "file": "files/anthem_ant-pay-25_v1.html"
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "NCD-90.2",
+      "policy_title": "Medicare NCD 90.2 Next Generation Sequencing and Genetic Testing",
+      "topic_id": "genetic_testing",
+      "version_label": "v1",
+      "effective_date": "2025-01-01",
+      "source_url": "https://www.cms.gov/medicare-coverage-database/downloads/downloads.aspx",
+      "file": "files/medicare_ncd-90_2_v1.html"
+    },
+    {
+      "payer": "cigna",
+      "policy_id": "CIG-IP0063",
+      "policy_title": "Cigna Coverage Policy IP0063: Genetic and Molecular Diagnostic Testing",
+      "topic_id": "genetic_testing",
+      "version_label": "v1",
+      "effective_date": "2026-02-01",
+      "source_url": "https://static.cigna.com/assets/chcp/pdf/coveragePolicies/pharmacy/ip_0063_coveragepositioncriteria_risdiplam.pdf",
+      "file": "files/cigna_ip-0063_v1.html"
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "LCD-L33822",
+      "policy_title": "Medicare LCD L33822 Continuous Glucose Monitors (CGM) and Supplies",
+      "topic_id": "diabetes_cgm",
+      "version_label": "v1",
+      "effective_date": "2025-04-01",
+      "source_url": "https://www.cms.gov/medicare-coverage-database/downloads/downloads.aspx",
+      "file": "files/medicare_lcd-l33822_v1.html"
+    },
+    {
+      "payer": "humana",
+      "policy_id": "HUM-CGM-041",
+      "policy_title": "Humana Medical Coverage Policy HUM-CGM-041: Continuous Glucose Monitors",
+      "topic_id": "diabetes_cgm",
+      "version_label": "v1",
+      "effective_date": "2026-01-01",
+      "source_url": "https://mcp.humana.com/tad/tad_new/Home.aspx",
+      "file": "files/humana_hum-cgm-041_v1.html"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+[console_scripts]
+policy-pipeline = pipeline.cli:main

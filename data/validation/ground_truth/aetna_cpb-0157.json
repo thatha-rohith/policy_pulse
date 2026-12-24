@@ -1,0 +1,21 @@
+{
+  "payer": "aetna",
+  "policy_id": "CPB-0157",
+  "topic_id": "bariatric_surgery",
+  "procedure_codes": [
+    "43644",
+    "43645",
+    "43775",
+    "43846"
+  ],
+  "diagnosis_codes": [
+    "E66.01",
+    "E66.2",
+    "G47.33"
+  ],
+  "coverage_decision": "conditional",
+  "prior_authorization": "required",
+  "modifier_rules": "standard_ncci_edits_only",
+  "frequency_limits": "one primary obesity surgical procedure per lifetime",
+  "effective_date": "2026-02-01"
+}

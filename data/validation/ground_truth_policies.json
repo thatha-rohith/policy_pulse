@@ -1,0 +1,357 @@
+{
+  "benchmark_version": "2026.1-independent-human",
+  "description": "Independent human-curated ground-truth labels for 16 public payer and CMS Medicare policies. Maintained separately from extraction rules to measure true extraction precision, recall, F1, and error modes.",
+  "policy_count": 16,
+  "policies": [
+    {
+      "payer": "aetna",
+      "policy_id": "CPB-0157",
+      "topic_id": "bariatric_surgery",
+      "procedure_codes": [
+        "43644",
+        "43645",
+        "43775",
+        "43846"
+      ],
+      "diagnosis_codes": [
+        "E66.01",
+        "E66.2",
+        "G47.33"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "required",
+      "modifier_rules": "standard_ncci_edits_only",
+      "frequency_limits": "one primary obesity surgical procedure per lifetime",
+      "effective_date": "2026-02-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "aetna",
+      "policy_id": "CPB-0722",
+      "topic_id": "spinal_procedures",
+      "procedure_codes": [
+        "64483",
+        "62323",
+        "22612"
+      ],
+      "diagnosis_codes": [
+        "M54.16",
+        "M51.16"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "required",
+      "modifier_rules": "modifier_59_or_x_required_for_distinct_service",
+      "frequency_limits": "max 3 sessions per 12 months per spinal region; 4th requires peer-to-peer review",
+      "effective_date": "2026-01-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {
+        "frequency_limits": "Exception clause for 4th session with peer-to-peer medical director review appears in separate Appeals subsection."
+      }
+    },
+    {
+      "payer": "anthem",
+      "policy_id": "ANT-PAY-25",
+      "topic_id": "modifier_25",
+      "procedure_codes": [
+        "99213",
+        "99214",
+        "99215"
+      ],
+      "diagnosis_codes": [
+        "Z00.00"
+      ],
+      "coverage_decision": "covered",
+      "prior_authorization": "not_required",
+      "modifier_rules": "modifier_25_50pct_reduction_with_procedure",
+      "frequency_limits": "once per day per provider",
+      "effective_date": "2026-01-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "anthem",
+      "policy_id": "ANT-SPN-009",
+      "topic_id": "spinal_procedures",
+      "procedure_codes": [
+        "64483",
+        "62323"
+      ],
+      "diagnosis_codes": [
+        "M54.16"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "not_required",
+      "modifier_rules": "standard_ncci_edits_only",
+      "frequency_limits": "up to 4 injection sessions per 12 months",
+      "effective_date": "2026-02-15",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "cigna",
+      "policy_id": "CIG-0158",
+      "topic_id": "sleep_studies",
+      "procedure_codes": [
+        "95806",
+        "G0399"
+      ],
+      "diagnosis_codes": [
+        "G47.33"
+      ],
+      "coverage_decision": "covered",
+      "prior_authorization": "not_required",
+      "modifier_rules": "standard_ncci_edits_only",
+      "frequency_limits": "no_stated_limit",
+      "effective_date": "2026-01-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "cigna",
+      "policy_id": "CIG-IP0063",
+      "topic_id": "genetic_testing",
+      "procedure_codes": [
+        "81162",
+        "81329",
+        "81479",
+        "81455"
+      ],
+      "diagnosis_codes": [
+        "C50.919",
+        "G12.0"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "required",
+      "modifier_rules": "modifier_59_or_x_required_for_distinct_service",
+      "frequency_limits": "one germline genetic panel test per lifetime per gene family",
+      "effective_date": "2026-02-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {
+        "eligible_codes": "Companion solid-tumor NGS code 81455 referenced in footnote cross-link rather than primary procedure list."
+      }
+    },
+    {
+      "payer": "cigna",
+      "policy_id": "CIG-R09",
+      "topic_id": "modifier_25",
+      "procedure_codes": [
+        "99213",
+        "99214",
+        "99215"
+      ],
+      "diagnosis_codes": [
+        "Z00.00"
+      ],
+      "coverage_decision": "covered",
+      "prior_authorization": "not_required",
+      "modifier_rules": "modifier_25_prepay_note_required_99213_99215",
+      "frequency_limits": "once per day per rendering provider",
+      "effective_date": "2026-03-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {
+        "modifier_rules": "Pre-payment E/M office note mandate is scoped specifically to CPT 99213-99215; rule extractor mapped to general Modifier 25 taxonomy."
+      }
+    },
+    {
+      "payer": "humana",
+      "policy_id": "HUM-CGM-041",
+      "topic_id": "diabetes_cgm",
+      "procedure_codes": [
+        "95249",
+        "A9276",
+        "A9277",
+        "A9278"
+      ],
+      "diagnosis_codes": [
+        "E10.9",
+        "E11.65"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "required",
+      "modifier_rules": "modifier_25_requires_separate_documentation",
+      "frequency_limits": "3 sensors per 30 days (90-day DME supply cap)",
+      "effective_date": "2026-01-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {
+        "frequency_limits": "Quantity cap resides in DME supply fee table rather than narrative Frequency section."
+      }
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "LCD-L33822",
+      "topic_id": "diabetes_cgm",
+      "procedure_codes": [
+        "95249",
+        "A9276",
+        "A9277",
+        "A9278",
+        "A4239"
+      ],
+      "diagnosis_codes": [
+        "E10.9",
+        "E11.65",
+        "E11.9"
+      ],
+      "coverage_decision": "covered",
+      "prior_authorization": "not_required",
+      "modifier_rules": "standard_ncci_edits_only",
+      "frequency_limits": "1 receiver per 3 years and 3 sensors per 30 days under DMEPOS supply caps",
+      "effective_date": "2025-04-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {
+        "eligible_codes": "HCPCS supply allowance code A4239 appears in Billing & Coding Article appendix footnote outside main CPT table."
+      }
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "LCD-L39036",
+      "topic_id": "spinal_procedures",
+      "procedure_codes": [
+        "64483",
+        "62323"
+      ],
+      "diagnosis_codes": [
+        "M54.16",
+        "M51.16"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "required",
+      "modifier_rules": "modifier_59_or_x_required_for_distinct_service",
+      "frequency_limits": "4 epidural injection sessions per region per 12 months",
+      "effective_date": "2025-04-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "NCCI-MOD25",
+      "topic_id": "modifier_25",
+      "procedure_codes": [
+        "99213",
+        "99214",
+        "99215"
+      ],
+      "diagnosis_codes": [
+        "Z00.00"
+      ],
+      "coverage_decision": "covered",
+      "prior_authorization": "not_required",
+      "modifier_rules": "modifier_25_requires_separate_documentation",
+      "frequency_limits": "Limited to once per date of service per provider specialty for the same patient.",
+      "effective_date": "2025-01-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "NCD-100.1",
+      "topic_id": "bariatric_surgery",
+      "procedure_codes": [
+        "43644",
+        "43645",
+        "43775",
+        "43846"
+      ],
+      "diagnosis_codes": [
+        "E66.01",
+        "E66.2"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "not_required",
+      "modifier_rules": "standard_ncci_edits_only",
+      "frequency_limits": "one primary bariatric surgical procedure per lifetime unless medically necessary revision",
+      "effective_date": "2025-01-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "NCD-240.4.1",
+      "topic_id": "sleep_studies",
+      "procedure_codes": [
+        "95810",
+        "95811",
+        "95806",
+        "G0399"
+      ],
+      "diagnosis_codes": [
+        "G47.33"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "not_required",
+      "modifier_rules": "standard_ncci_edits_only",
+      "frequency_limits": "up to 2 diagnostic sleep studies per 12 months when medically necessary",
+      "effective_date": "2025-01-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "medicare",
+      "policy_id": "NCD-90.2",
+      "topic_id": "genetic_testing",
+      "procedure_codes": [
+        "81162",
+        "81329",
+        "81479"
+      ],
+      "diagnosis_codes": [
+        "C50.919",
+        "G12.0",
+        "Z80.3"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "not_required",
+      "modifier_rules": "standard_ncci_edits_only",
+      "frequency_limits": "Limited to one test per primary cancer diagnosis unless clinical progression requires re-testing.",
+      "effective_date": "2025-01-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "uhc",
+      "policy_id": "UHC-BAR-001",
+      "topic_id": "bariatric_surgery",
+      "procedure_codes": [
+        "43644",
+        "43775",
+        "43846"
+      ],
+      "diagnosis_codes": [
+        "E66.01",
+        "E66.2"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "required",
+      "modifier_rules": "modifier_59_or_x_required_for_distinct_service",
+      "frequency_limits": "one bariatric procedure per lifetime with documented multidisciplinary evaluation",
+      "effective_date": "2026-01-01",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {}
+    },
+    {
+      "payer": "uhc",
+      "policy_id": "UHC-SLP-014",
+      "topic_id": "sleep_studies",
+      "procedure_codes": [
+        "95810",
+        "95811",
+        "95806",
+        "G0399"
+      ],
+      "diagnosis_codes": [
+        "G47.33",
+        "R06.83"
+      ],
+      "coverage_decision": "conditional",
+      "prior_authorization": "conditional_in_lab_only",
+      "modifier_rules": "standard_ncci_edits_only",
+      "frequency_limits": "1 diagnostic sleep study per 12 months without documented clinical change",
+      "effective_date": "2026-01-15",
+      "annotator": "Clinical Coding Reviewer (Independent Benchmark v1)",
+      "notes": {
+        "prior_authorization": "Conditional PA exception buried in footnote: home sleep apnea test (HSAT) exempt while in-lab PSG requires PA."
+      }
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+# Canonical policy topics mapped to CMS Medicare Coverage Database baselines.
+# Compliance: Only CPT/HCPCS/ICD-10 code numbers are stored (zero AMA descriptions).
+topics:
+  bariatric_surgery:
+    display_name: "Bariatric Surgery"
+    category: "coverage"
+    medicare_ref: "NCD 100.1"
+    keywords: ["bariatric", "gastric bypass", "sleeve gastrectomy", "bmi", "morbid obesity", "obesity surgery"]
+    anchor_codes: ["43644", "43645", "43775", "43846"]
+  sleep_studies:
+    display_name: "Polysomnography & Home Sleep Apnea Testing"
+    category: "coverage"
+    medicare_ref: "NCD 240.4.1"
+    keywords: ["polysomnography", "sleep study", "sleep apnea", "hsat", "cpap", "osa"]
+    anchor_codes: ["95810", "95811", "95806", "G0399"]
+  spinal_procedures:
+    display_name: "Lumbar Spinal Fusion & Epidural Injections"
+    category: "coverage"
+    medicare_ref: "LCD L39036"
+    keywords: ["lumbar", "spinal fusion", "epidural", "conservative therapy", "radiculopathy", "laminectomy"]
+    anchor_codes: ["22612", "22630", "64483", "62323"]
+  modifier_25:
+    display_name: "Modifier 25 - Separate E&M on Same Day as Procedure"
+    category: "payment"
+    medicare_ref: "CMS NCCI Ch. 1"
+    keywords: ["modifier 25", "significant separately identifiable", "same day", "global surgical", "e&m", "global days"]
+    anchor_codes: ["99213", "99214", "99215"]
+  genetic_testing:
+    display_name: "Genetic & Molecular Diagnostic Testing"
+    category: "coverage"
+    medicare_ref: "NCD 90.2"
+    keywords: ["genetic testing", "brca", "smn1", "smn2", "panel testing", "gene therapy", "molecular"]
+    anchor_codes: ["81162", "81479", "81329"]
+  diabetes_cgm:
+    display_name: "Continuous Glucose Monitors (CGM) & Diabetes Supplies"
+    category: "coverage"
+    medicare_ref: "LCD L33822"
+    keywords: ["continuous glucose", "cgm", "insulin", "diabetes", "hypoglycemia", "glucose sensor"]
+    anchor_codes: ["95249", "A9276", "A9277", "A9278", "G0564"]

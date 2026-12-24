@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "policy-benchmarking-pipeline"
+version = "1.0.0"
+description = "Re-runnable AI pipeline for benchmarking US healthcare payer coverage and payment policies against Medicare."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pydantic>=2.5",
+    "httpx>=0.27",
+    "beautifulsoup4>=4.12",
+    "pdfplumber>=0.11",
+    "PyYAML>=6.0",
+]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.36", "pandas>=2.1", "plotly>=5.22"]
+fast-fuzzy = ["rapidfuzz>=3.9"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+policy-pipeline = "pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

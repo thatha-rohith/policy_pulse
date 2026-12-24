@@ -1,0 +1,20 @@
+{
+  "payer": "uhc",
+  "policy_id": "UHC-SLP-014",
+  "topic_id": "sleep_studies",
+  "procedure_codes": [
+    "95810",
+    "95811",
+    "95806",
+    "G0399"
+  ],
+  "diagnosis_codes": [
+    "G47.33",
+    "R06.83"
+  ],
+  "coverage_decision": "conditional",
+  "prior_authorization": "required",
+  "modifier_rules": "standard_ncci_edits_only",
+  "frequency_limits": "1 diagnostic sleep study per 12 months without documented clinical change",
+  "effective_date": "2026-01-15"
+}

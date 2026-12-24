@@ -1,0 +1,17 @@
+{
+  "payer": "cigna",
+  "policy_id": "CIG-0158",
+  "topic_id": "sleep_studies",
+  "procedure_codes": [
+    "95806",
+    "G0399"
+  ],
+  "diagnosis_codes": [
+    "G47.33"
+  ],
+  "coverage_decision": "covered",
+  "prior_authorization": "not_required",
+  "modifier_rules": "standard_ncci_edits_only",
+  "frequency_limits": "no_stated_limit",
+  "effective_date": "2026-01-01"
+}

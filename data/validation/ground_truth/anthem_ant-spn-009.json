@@ -1,0 +1,17 @@
+{
+  "payer": "anthem",
+  "policy_id": "ANT-SPN-009",
+  "topic_id": "spinal_procedures",
+  "procedure_codes": [
+    "64483",
+    "62323"
+  ],
+  "diagnosis_codes": [
+    "M54.16"
+  ],
+  "coverage_decision": "conditional",
+  "prior_authorization": "not_required",
+  "modifier_rules": "standard_ncci_edits_only",
+  "frequency_limits": "up to 4 injection sessions per 12 months",
+  "effective_date": "2026-02-15"
+}
