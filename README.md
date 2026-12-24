@@ -6,7 +6,7 @@ PolicyPulse AI is an end-to-end, citation-locked, full-stack payment integrity i
 
 ---
 
-## Key Enterprise Capabilities (v4.0)
+## Key Enterprise Capabilities 
 
 1. **Built-In Daily Automatic Downloader & Polite Crawler (`src/pipeline/ingest/scheduler.py`, `crawler.py`)**
    - Monitors **19 verified public official policy URLs** across **CMS Medicare, UnitedHealthcare, Aetna, Cigna, Elevance/Anthem, and Humana**.
